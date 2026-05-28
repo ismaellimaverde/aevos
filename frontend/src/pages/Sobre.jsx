@@ -32,12 +32,13 @@ const Sobre = () => {
       <section className="section-pad">
         <div className="aevos-container grid lg:grid-cols-5 gap-10">
           <div className="lg:col-span-2">
-            <div className="aspect-[4/5] border border-[#E0E0E0] bg-[#E6F8FF] flex items-center justify-center">
-              <div className="text-center p-8">
-                <Logo />
-                <p className="mt-3 text-xs text-[#666] uppercase tracking-[0.18em]">Foto institucional</p>
-                <p className="text-xs text-[#666] mt-1">a ser inserida</p>
-              </div>
+            <div className="aspect-[4/5] border border-[#E0E0E0] bg-[#E6F8FF] overflow-hidden">
+              <img
+                src="/assets/dr-guilherme.jpg"
+                alt="Dr. Guilherme Affonso Lima — Clínica AEVOS"
+                className="w-full h-full object-cover"
+                loading="eager"
+              />
             </div>
           </div>
 

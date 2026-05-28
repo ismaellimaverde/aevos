@@ -101,19 +101,20 @@ const Home = () => {
           </div>
 
           <div className="relative" data-testid="hero-visual">
-            {/* Placeholder for Dr. Guilherme photo — clean frame, no gradient */}
-            <div className="aspect-[4/5] border border-[#E0E0E0] bg-[#E6F8FF] flex items-center justify-center">
-              <div className="text-center p-8">
-                <Logo />
-                <p className="mt-4 text-xs text-[#666] uppercase tracking-[0.18em]">
-                  Foto do Dr. Guilherme
-                </p>
-                <p className="mt-1 text-xs text-[#666]">a ser inserida</p>
-              </div>
+            <div className="aspect-[4/5] border border-[#E0E0E0] bg-[#E6F8FF] overflow-hidden">
+              <img
+                src="/assets/dr-guilherme.jpg"
+                alt="Dr. Guilherme Affonso Lima — Clínica AEVOS"
+                className="w-full h-full object-cover"
+                loading="eager"
+              />
             </div>
             <div className="absolute -bottom-4 -left-4 bg-black text-white px-5 py-3 hidden md:block">
               <p className="font-display text-sm">Método MAP</p>
               <p className="text-xs text-white/70">Acompanhamento 4 meses</p>
+            </div>
+            <div className="absolute -top-4 -right-4 bg-[#00C4FF] text-black px-4 py-2 hidden md:block">
+              <p className="font-display font-bold text-xs tracking-wider">CRM SP 200364</p>
             </div>
           </div>
         </div>
@@ -345,11 +346,13 @@ const Home = () => {
       <section className="section-pad bg-[#E6F8FF] border-y border-[#E0E0E0]" data-testid="home-about">
         <div className="aevos-container grid lg:grid-cols-5 gap-10 items-center">
           <div className="lg:col-span-2">
-            <div className="aspect-[4/5] border border-[#E0E0E0] bg-white flex items-center justify-center">
-              <div className="text-center p-8">
-                <Logo />
-                <p className="mt-3 text-xs text-[#666] uppercase tracking-[0.18em]">Dr. Guilherme</p>
-              </div>
+            <div className="aspect-[4/5] border border-[#E0E0E0] bg-white overflow-hidden">
+              <img
+                src="/assets/dr-guilherme.jpg"
+                alt="Dr. Guilherme Affonso Lima"
+                className="w-full h-full object-cover"
+                loading="lazy"
+              />
             </div>
           </div>
           <div className="lg:col-span-3">
