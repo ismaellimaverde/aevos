@@ -1,0 +1,255 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* AEVOS Brand Book v1.0 */
+  --aevos-black: #000000;
+  --aevos-cyan: #00C4FF;
+  --aevos-white: #FFFFFF;
+  --aevos-dark-gray: #333333;
+  --aevos-medium-gray: #E0E0E0;
+  --aevos-light-cyan: #E6F8FF;
+}
+
+html, body {
+  background: #FFFFFF;
+  color: #333333;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  letter-spacing: -0.005em;
+}
+
+::selection {
+  background: #00C4FF;
+  color: #000000;
+}
+
+h1, h2, h3, h4, h5, h6, .font-display {
+  font-family: 'Poppins', system-ui, sans-serif;
+  letter-spacing: -0.02em;
+  color: #000000;
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 20%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 20%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 20%;
+    --primary: 0 0% 0%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 96%;
+    --secondary-foreground: 0 0% 0%;
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 40%;
+    --accent: 194 100% 50%;
+    --accent-foreground: 0 0% 0%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 88%;
+    --input: 0 0% 88%;
+    --ring: 194 100% 50%;
+    --radius: 0.25rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* AEVOS utilities */
+.aevos-container {
+  max-width: 1240px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+@media (min-width: 768px) {
+  .aevos-container { padding-left: 2rem; padding-right: 2rem; }
+}
+
+.aevos-eyebrow {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #00C4FF;
+}
+
+.aevos-divider {
+  width: 40px;
+  height: 2px;
+  background: #00C4FF;
+  display: inline-block;
+}
+
+/* Subtle entrance animation */
+.fade-up {
+  opacity: 0;
+  transform: translateY(16px);
+  animation: fadeUp 0.7s ease forwards;
+}
+@keyframes fadeUp {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.delay-1 { animation-delay: 0.08s; }
+.delay-2 { animation-delay: 0.16s; }
+.delay-3 { animation-delay: 0.24s; }
+.delay-4 { animation-delay: 0.32s; }
+
+/* Molecular hero pattern (no gradients, just lines) */
+.aevos-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(0,196,255,0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0,196,255,0.08) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.aevos-molecule {
+  background-color: #FFFFFF;
+  background-image:
+    radial-gradient(circle at 8% 18%, rgba(0,196,255,0.18) 0, rgba(0,196,255,0) 6px),
+    radial-gradient(circle at 22% 72%, rgba(0,196,255,0.16) 0, rgba(0,196,255,0) 5px),
+    radial-gradient(circle at 78% 28%, rgba(0,196,255,0.18) 0, rgba(0,196,255,0) 7px),
+    radial-gradient(circle at 92% 82%, rgba(0,196,255,0.14) 0, rgba(0,196,255,0) 5px),
+    radial-gradient(circle at 50% 50%, rgba(0,196,255,0.12) 0, rgba(0,196,255,0) 8px);
+}
+
+/* Buttons - sharp, modern */
+.btn-primary {
+  background: #000000;
+  color: #FFFFFF;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 0.85rem 1.6rem;
+  border: 1px solid #000000;
+  transition: background 180ms ease, color 180ms ease, border-color 180ms ease, transform 180ms ease;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.btn-primary:hover {
+  background: #00C4FF;
+  color: #000000;
+  border-color: #00C4FF;
+}
+
+.btn-ghost {
+  background: transparent;
+  color: #000000;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 0.85rem 1.6rem;
+  border: 1px solid #000000;
+  transition: background 180ms ease, color 180ms ease;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.btn-ghost:hover {
+  background: #000000;
+  color: #FFFFFF;
+}
+
+.btn-cyan {
+  background: #00C4FF;
+  color: #000000;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 0.85rem 1.6rem;
+  border: 1px solid #00C4FF;
+  transition: background 180ms ease, color 180ms ease;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.btn-cyan:hover {
+  background: #000000;
+  color: #FFFFFF;
+  border-color: #000000;
+}
+
+/* Cards */
+.aevos-card {
+  background: #FFFFFF;
+  border: 1px solid #E0E0E0;
+  transition: border-color 200ms ease, transform 200ms ease;
+}
+.aevos-card:hover {
+  border-color: #00C4FF;
+}
+
+/* Plan featured */
+.plan-featured {
+  border: 1px solid #000000;
+  position: relative;
+}
+.plan-featured::before {
+  content: 'MAIS ESCOLHIDO';
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #00C4FF;
+  color: #000000;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 0.65rem;
+  letter-spacing: 0.18em;
+  padding: 4px 10px;
+}
+
+/* Section spacing */
+.section-pad {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+@media (min-width: 768px) {
+  .section-pad { padding-top: 7rem; padding-bottom: 7rem; }
+}
+
+/* Disable native input outline */
+input:focus, textarea:focus, select:focus {
+  outline: none;
+}
+
+/* WhatsApp float */
+.wa-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 60;
+  background: #25D366;
+  color: #FFFFFF;
+  width: 56px;
+  height: 56px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: transform 200ms ease;
+}
+.wa-float:hover { transform: scale(1.05); }
