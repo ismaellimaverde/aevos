@@ -59,7 +59,7 @@ const Contato = () => {
             <div className="aevos-card p-7">
               <p className="aevos-eyebrow mb-3">Onde estamos</p>
               <ul className="space-y-3 text-sm text-[#333]">
-                <li className="flex items-start gap-2"><MapPin size={16} className="text-[#00C4FF] mt-0.5"/> R. Manoel de Oliveira, 269 — Mogi das Cruzes/SP · Alto Tietê</li>
+                <li className="flex items-start gap-2"><MapPin size={16} className="text-[#00C4FF] mt-0.5"/> R. Manoel de Oliveira, 269 / Torre 3 — Mogi das Cruzes/SP · Alto Tietê</li>
                 <li className="flex items-start gap-2"><Phone size={16} className="text-[#00C4FF] mt-0.5"/> (11) 91996-4646</li>
                 <li className="flex items-start gap-2"><Mail size={16} className="text-[#00C4FF] mt-0.5"/> contato@aevos.com.br</li>
                 <li className="flex items-start gap-2"><Instagram size={16} className="text-[#00C4FF] mt-0.5"/> @drguilherme.affonso</li>
