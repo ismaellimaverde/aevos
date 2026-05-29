@@ -278,10 +278,10 @@ const Home = () => {
       </section>
 
       {/* ============ SOBRE TEASER ============ */}
-      <section className="section-pad bg-[#E6F8FF] border-y border-[#E0E0E0]" data-testid="home-about">
+      <section className="section-pad bg-black" data-testid="home-about">
         <div className="aevos-container grid lg:grid-cols-5 gap-10 items-center">
           <div className="lg:col-span-2">
-            <div className="aspect-[4/5] border border-[#E0E0E0] bg-white overflow-hidden">
+            <div className="aspect-[4/5] border border-white/10 bg-white/5 overflow-hidden">
               <img
                 src="/assets/dr-guilherme.jpg"
                 alt="Dr. Guilherme Affonso Lima"
@@ -292,17 +292,17 @@ const Home = () => {
           </div>
           <div className="lg:col-span-3">
             <div className="aevos-eyebrow mb-3">Sobre o Dr. Guilherme</div>
-            <h2 className="font-display font-bold text-3xl md:text-4xl text-black leading-[1.1]">
+            <h2 className="font-display font-bold text-3xl md:text-4xl text-white leading-[1.1]">
               Medicina baseada em evidência. <br/>Acompanhamento humano de verdade.
             </h2>
-            <p className="mt-5 text-[#333333]">
+            <p className="mt-5 text-white/80">
               Dr. Guilherme Affonso Lima — médico com especialidade em Medicina Preventiva e Social
               (CRM SP 200364 · RQE 120948) — conduz na AEVOS uma equipe multidisciplinar focada em
               saúde metabólica, performance e longevidade.
             </p>
             <div className="mt-7">
               <Link to="/sobre" data-testid="home-about-cta">
-                <span className="btn-ghost">Conhecer o Dr. Guilherme <ArrowRight size={16} /></span>
+                <span className="btn-ghost" style={{borderColor:"#FFFFFF", color:"#FFFFFF"}}>Conhecer o Dr. Guilherme <ArrowRight size={16} /></span>
               </Link>
             </div>
           </div>
