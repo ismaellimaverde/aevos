@@ -78,21 +78,32 @@ const Header = () => {
 
       {open && (
         <div className="lg:hidden border-t border-[#E0E0E0] bg-white" data-testid="mobile-nav">
-          <div className="aevos-container py-4 flex flex-col gap-3">
+          <div className="aevos-container py-4 flex flex-col gap-2">
             {NAV.map((item) => (
               <NavLink
                 key={item.to}
                 to={item.to}
                 onClick={() => setOpen(false)}
                 className={({ isActive }) =>
-                  `font-display text-base ${isActive ? "text-black font-semibold" : "text-[#333333]"}`
+                  `relative font-display text-base px-3 py-2 transition-colors group inline-block w-fit ${
+                    isActive
+                      ? "bg-[#00C4FF] text-black font-semibold"
+                      : "text-[#333333] hover:text-black"
+                  }`
                 }
                 data-testid={`mobile-nav-${item.label.toLowerCase()}`}
               >
-                {item.label}
+                {({ isActive }) => (
+                  <>
+                    {item.label}
+                    {!isActive && (
+                      <span className="absolute left-3 right-3 -bottom-0.5 h-[2px] bg-[#00C4FF] origin-left scale-x-0 transition-transform duration-200 group-hover:scale-x-100" />
+                    )}
+                  </>
+                )}
               </NavLink>
             ))}
-            <div className="flex flex-col gap-2 pt-2">
+            <div className="flex flex-col gap-2 pt-3">
               <Link to="/mapeamento" onClick={() => setOpen(false)}>
                 <span className="btn-cyan w-full justify-center text-[0.85rem]">Mapeamento IA</span>
               </Link>
