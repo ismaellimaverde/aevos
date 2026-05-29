@@ -5,6 +5,7 @@ import {
   Heart, Target, Sparkles, ArrowRight, CheckCircle2, Shield
 } from "lucide-react";
 import Logo from "@/components/aevos/Logo";
+import Testimonials from "@/components/aevos/Testimonials";
 
 const Pillar = ({ letter, title, desc }) => (
   <div className="aevos-card p-6">
@@ -276,6 +277,9 @@ const Home = () => {
           </div>
         </div>
       </section>
+
+      {/* ============ DEPOIMENTOS ============ */}
+      <Testimonials />
 
       {/* ============ SOBRE TEASER ============ */}
       <section className="section-pad bg-black" data-testid="home-about">
