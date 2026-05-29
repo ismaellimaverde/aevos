@@ -8,7 +8,12 @@ const Footer = () => {
     <footer className="bg-black text-white" data-testid="site-footer">
       <div className="aevos-container pt-8 pb-12 md:pt-10 md:pb-14 grid gap-10 md:grid-cols-4">
         <div className="md:col-span-1">
-          <Logo variant="light" />
+          <img
+            src="/assets/aevos-horizontal-light.svg"
+            alt="AEVOS — Ciência que multiplica vida"
+            className="h-9 w-auto"
+            draggable={false}
+          />
           <p className="mt-4 text-sm text-white/70 max-w-xs">
             Ciência que multiplica vida. Medicina preventiva, performance e longevidade
             em Mogi das Cruzes e Alto Tietê.
