@@ -292,7 +292,7 @@ const Home = () => {
           </div>
           <div className="lg:col-span-3">
             <div className="aevos-eyebrow mb-3">Sobre o Dr. Guilherme</div>
-            <h2 className="font-display font-bold text-3xl md:text-4xl text-white leading-[1.1]">
+            <h2 className="font-display font-bold text-3xl md:text-4xl !text-white leading-[1.1]">
               Medicina baseada em evidência. <br/>Acompanhamento humano de verdade.
             </h2>
             <p className="mt-5 text-white/80">
@@ -302,7 +302,7 @@ const Home = () => {
             </p>
             <div className="mt-7">
               <Link to="/sobre" data-testid="home-about-cta">
-                <span className="btn-ghost" style={{borderColor:"#FFFFFF", color:"#FFFFFF"}}>Conhecer o Dr. Guilherme <ArrowRight size={16} /></span>
+                <span className="btn-ghost-on-dark">Conhecer o Dr. Guilherme <ArrowRight size={16} /></span>
               </Link>
             </div>
           </div>

@@ -169,6 +169,27 @@ h1, h2, h3, h4, h5, h6, .font-display {
   color: #FFFFFF;
 }
 
+/* Ghost button variant for dark backgrounds — white default, AEVOS cyan on hover */
+.btn-ghost-on-dark {
+  background: transparent;
+  color: #FFFFFF;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 0.85rem 1.6rem;
+  border: 1px solid #FFFFFF;
+  transition: background 180ms ease, color 180ms ease, border-color 180ms ease;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.btn-ghost-on-dark:hover {
+  background: #00C4FF;
+  color: #000000;
+  border-color: #00C4FF;
+}
+
 .btn-cyan {
   background: #00C4FF;
   color: #000000;
