@@ -101,39 +101,15 @@ const Home = () => {
           </div>
 
           <div className="relative" data-testid="hero-visual">
-            <div className="aspect-[4/5] border border-[#E0E0E0] bg-[#E6F8FF] overflow-hidden">
+            <div className="aspect-[4/5] bg-white overflow-hidden flex items-center justify-center">
               <img
-                src="/assets/dr-guilherme.jpg"
-                alt="Dr. Guilherme Affonso Lima — Clínica AEVOS"
-                className="w-full h-full object-cover"
+                src="/assets/hero-lifestyle.png"
+                alt="Performance, saúde metabólica e longevidade — Clínica AEVOS"
+                className="w-full h-full object-contain"
                 loading="eager"
               />
             </div>
-            <div className="absolute -bottom-4 -left-4 bg-black text-white px-5 py-3 hidden md:block">
-              <p className="font-display text-sm">Método MAP</p>
-              <p className="text-xs text-white/70">Acompanhamento 4 meses</p>
-            </div>
-            <div className="absolute -top-4 -right-4 bg-[#00C4FF] text-black px-4 py-2 hidden md:block">
-              <p className="font-display font-bold text-xs tracking-wider">CRM SP 200364</p>
-            </div>
           </div>
-        </div>
-      </section>
-
-      {/* ============ PROVA SOCIAL ============ */}
-      <section className="border-b border-[#E0E0E0]" data-testid="home-credentials">
-        <div className="aevos-container py-10 grid grid-cols-2 md:grid-cols-4 gap-6">
-          {[
-            { label: "CRM SP", value: "200364" },
-            { label: "RQE", value: "120948" },
-            { label: "Especialidade", value: "Medicina Preventiva" },
-            { label: "Equipe", value: "Médico · Nutri · Personal" },
-          ].map((b, i) => (
-            <div key={i} className="text-center md:text-left">
-              <p className="aevos-eyebrow">{b.label}</p>
-              <p className="font-display font-semibold text-base text-black mt-1">{b.value}</p>
-            </div>
-          ))}
         </div>
       </section>
 
