@@ -272,7 +272,7 @@ const Mapeamento = () => {
               </div>
 
               <div className="mt-8 flex flex-wrap gap-3">
-                <Link to="/contato"><span className="btn-primary">Agendar Consulta Inicial <ArrowRight size={16}/></span></Link>
+                <Link to="/contato"><span className="btn-primary">Agendar Consulta <ArrowRight size={16}/></span></Link>
                 <button onClick={restart} className="btn-ghost" data-testid="quiz-restart">Refazer mapeamento</button>
               </div>
             </div>

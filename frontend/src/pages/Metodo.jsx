@@ -20,7 +20,7 @@ const Metodo = () => {
         title="Não é uma consulta. É um protocolo de transformação."
         subtitle="O Método MAP — Mapear, Ajustar, Progredir — é o desenho clínico que sustenta cada paciente AEVOS por 4 meses de acompanhamento integrado."
       >
-        <Link to="/contato"><span className="btn-primary">Agendar Consulta Inicial</span></Link>
+        <Link to="/contato"><span className="btn-primary">Agendar Consulta</span></Link>
       </PageHero>
 
       <section className="section-pad">
@@ -67,7 +67,7 @@ const Metodo = () => {
             Pronto para começar com uma <span className="text-[#00C4FF]">leitura clínica</span> precisa?
           </h2>
           <div className="mt-8 flex flex-wrap gap-3 justify-center">
-            <Link to="/contato"><span className="btn-cyan">Agendar Consulta Inicial</span></Link>
+            <Link to="/contato"><span className="btn-cyan">Agendar Consulta</span></Link>
             <Link to="/planos"><span className="btn-ghost" style={{borderColor:"#FFFFFF", color:"#FFFFFF"}}>Ver Planos & Investimento</span></Link>
           </div>
         </div>

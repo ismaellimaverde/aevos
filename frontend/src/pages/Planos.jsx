@@ -170,7 +170,7 @@ const Planos = () => {
             Dúvidas? Vamos conversar antes de você decidir.
           </h2>
           <div className="mt-8 flex flex-wrap gap-3 justify-center">
-            <Link to="/contato"><span className="btn-cyan">Agendar Consulta Inicial</span></Link>
+            <Link to="/contato"><span className="btn-cyan">Agendar Consulta</span></Link>
             <a href="https://wa.me/5511919964646" target="_blank" rel="noreferrer"><span className="btn-ghost" style={{borderColor:"#FFFFFF", color:"#FFFFFF"}}>Falar no WhatsApp</span></a>
           </div>
         </div>

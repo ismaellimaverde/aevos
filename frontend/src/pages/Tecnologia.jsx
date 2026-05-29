@@ -95,7 +95,7 @@ const Tecnologia = () => {
             Quer entender qual conjunto de exames faz sentido para <span className="text-[#00C4FF]">você</span>?
           </h2>
           <div className="mt-8 flex flex-wrap gap-3 justify-center">
-            <Link to="/contato"><span className="btn-cyan">Agendar Consulta Inicial</span></Link>
+            <Link to="/contato"><span className="btn-cyan">Agendar Consulta</span></Link>
             <Link to="/mapeamento"><span className="btn-ghost" style={{borderColor:"#FFFFFF", color:"#FFFFFF"}}>Fazer Mapeamento Online</span></Link>
           </div>
         </div>

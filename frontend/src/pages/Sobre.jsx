@@ -103,7 +103,7 @@ const Sobre = () => {
             Quer iniciar com uma <span className="text-[#00C4FF]">avaliação clínica completa</span>?
           </h2>
           <div className="mt-8">
-            <Link to="/contato"><span className="btn-cyan">Agendar Consulta Inicial</span></Link>
+            <Link to="/contato"><span className="btn-cyan">Agendar Consulta</span></Link>
           </div>
         </div>
       </section>

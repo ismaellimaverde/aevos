@@ -84,7 +84,7 @@ const Home = () => {
             </p>
             <div className="mt-8 flex flex-wrap gap-3 fade-up delay-3">
               <Link to="/contato" data-testid="hero-cta-primary">
-                <span className="btn-primary">Agendar Consulta Inicial <ArrowRight size={16} /></span>
+                <span className="btn-primary">Agendar Consulta <ArrowRight size={16} /></span>
               </Link>
               <Link to="/mapeamento" data-testid="hero-cta-secondary">
                 <span className="btn-ghost">Descobrir meu perfil metabólico</span>
@@ -339,7 +339,7 @@ const Home = () => {
           </h2>
           <div className="mt-8 flex flex-wrap gap-3 justify-center">
             <Link to="/contato">
-              <span className="btn-cyan">Agendar Consulta Inicial <ArrowRight size={16} /></span>
+              <span className="btn-cyan">Agendar Consulta <ArrowRight size={16} /></span>
             </Link>
             <Link to="/mapeamento">
               <span className="btn-ghost-on-dark">Fazer Mapeamento Online</span>
