@@ -114,7 +114,7 @@ const Home = () => {
       </section>
 
       {/* ============ MÉTODO ============ */}
-      <section className="section-pad" data-testid="home-method">
+      <section className="pt-6 md:pt-10 pb-20 md:pb-28" data-testid="home-method">
         <div className="aevos-container">
           <div className="max-w-3xl">
             <div className="aevos-eyebrow mb-3">O Método AEVOS</div>
