@@ -89,7 +89,7 @@ const Tecnologia = () => {
         </div>
       </section>
 
-      <section className="section-pad bg-black text-white text-center">
+      <section className="pt-20 md:pt-28 pb-10 md:pb-14 bg-black text-white text-center">
         <div className="aevos-container">
           <h2 className="font-display font-bold text-3xl md:text-5xl max-w-3xl mx-auto leading-[1.1] !text-white">
             Quer entender qual conjunto de exames faz sentido para <span className="text-[#00C4FF]">você</span>?
