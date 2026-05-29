@@ -217,47 +217,6 @@ const Home = () => {
         </div>
       </section>
 
-      {/* ============ MAPEAMENTO IA CTA ============ */}
-      <section className="bg-black text-white section-pad" data-testid="home-quiz-cta">
-        <div className="aevos-container grid lg:grid-cols-2 gap-10 items-center">
-          <div>
-            <div className="aevos-eyebrow mb-4">Mapeamento Metabólico · IA</div>
-            <h2 className="font-display font-bold text-3xl md:text-5xl leading-[1.1]">
-              Descubra seu perfil metabólico <span className="text-[#00C4FF]">gratuitamente</span>.
-            </h2>
-            <p className="mt-5 text-white/80 max-w-xl">
-              Um teste curto, baseado em ciência, com leitura personalizada gerada com apoio de
-              IA. Análise educativa — não substitui consulta médica.
-            </p>
-            <div className="mt-7">
-              <Link to="/mapeamento" data-testid="home-quiz-button">
-                <span className="btn-cyan">Fazer meu Mapeamento Metabólico <ArrowRight size={16} /></span>
-              </Link>
-            </div>
-            <p className="mt-6 text-xs text-white/60 max-w-xl">
-              Esta análise tem fins educativos e de orientação. Não constitui diagnóstico médico.
-              Agende sua consulta para avaliação clínica completa.
-            </p>
-          </div>
-          <div className="border border-white/20 p-6 md:p-8">
-            <p className="aevos-eyebrow" style={{color: "#00C4FF"}}>Como funciona</p>
-            <ol className="mt-4 space-y-4 text-sm">
-              {[
-                "Escolha o perfil que mais se aproxima de você",
-                "Responda 5 a 7 perguntas rápidas",
-                "Receba uma leitura personalizada do seu perfil metabólico",
-                "Agende uma consulta para avaliação clínica completa",
-              ].map((s, i) => (
-                <li key={i} className="flex gap-3 items-start">
-                  <span className="font-display font-bold text-[#00C4FF] w-6">{String(i+1).padStart(2,"0")}</span>
-                  <span className="text-white/85">{s}</span>
-                </li>
-              ))}
-            </ol>
-          </div>
-        </div>
-      </section>
-
       {/* ============ PLANOS ============ */}
       <section className="section-pad" data-testid="home-plans">
         <div className="aevos-container">
