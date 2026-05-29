@@ -89,7 +89,7 @@ const Planos = () => {
                     </li>
                   ))}
                 </ul>
-                <Link to="/contato" className="mt-6 inline-block w-full">
+                <Link to="/contato" className={`inline-block w-full ${p.key === "elite" ? "mt-6" : "mt-12"}`}>
                   <span className={`${p.featured ? "btn-primary" : "btn-ghost"} w-full justify-center`}>Falar com a clínica <ArrowRight size={16}/></span>
                 </Link>
               </div>
