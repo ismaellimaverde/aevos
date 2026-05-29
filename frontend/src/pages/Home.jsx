@@ -72,7 +72,7 @@ const Home = () => {
     <div data-testid="page-home">
       {/* ============ HERO ============ */}
       <section className="aevos-molecule border-b border-[#E0E0E0]" data-testid="home-hero">
-        <div className="aevos-container py-20 md:py-28 grid lg:grid-cols-2 gap-12 items-center">
+        <div className="aevos-container pt-8 md:pt-12 pb-20 md:pb-28 grid lg:grid-cols-2 gap-12 items-center">
           <div>
             <div className="aevos-eyebrow mb-5 fade-up">Medicina preventiva · Performance · Longevidade</div>
             <h1 className="font-display font-bold text-4xl sm:text-5xl lg:text-[4rem] leading-[1.02] text-black fade-up delay-1">
