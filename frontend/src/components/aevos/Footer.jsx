@@ -15,8 +15,8 @@ const Footer = () => {
             draggable={false}
           />
           <p className="mt-4 text-sm text-white/70 max-w-xs">
-            Ciência que multiplica vida. Medicina preventiva, performance e longevidade
-            em Mogi das Cruzes e Alto Tietê.
+            <span className="text-[#00C4FF]">Ciência que multiplica vida.</span> Medicina preventiva, performance e longevidade
+            em Mogi das Cruzes e Alto Tietê. <strong className="font-semibold text-white">Atendimento online</strong> em todo o Brasil.
           </p>
         </div>
 
