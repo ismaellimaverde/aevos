@@ -23,7 +23,12 @@ const Header = () => {
     >
       <div className="aevos-container flex h-16 items-center justify-between">
         <Link to="/" className="flex items-center" data-testid="header-logo">
-          <Logo />
+          <img
+            src="/assets/aevos-horizontal.svg"
+            alt="AEVOS — Ciência que multiplica vida"
+            className="h-8 md:h-9 w-auto"
+            draggable={false}
+          />
         </Link>
 
         <nav className="hidden lg:flex items-center gap-7" data-testid="desktop-nav">
