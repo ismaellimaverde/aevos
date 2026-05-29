@@ -6,7 +6,7 @@ import { Instagram, Mail, MapPin } from "lucide-react";
 const Footer = () => {
   return (
     <footer className="bg-black text-white" data-testid="site-footer">
-      <div className="aevos-container py-16 grid gap-10 md:grid-cols-4">
+      <div className="aevos-container pt-8 pb-12 md:pt-10 md:pb-14 grid gap-10 md:grid-cols-4">
         <div className="md:col-span-1">
           <Logo variant="light" />
           <p className="mt-4 text-sm text-white/70 max-w-xs">

@@ -331,10 +331,10 @@ const Home = () => {
       </section>
 
       {/* ============ FINAL CTA ============ */}
-      <section className="bg-black text-white section-pad" data-testid="home-final-cta">
+      <section className="bg-black text-white pt-10 md:pt-12 pb-10 md:pb-12" data-testid="home-final-cta">
         <div className="aevos-container text-center">
-          <div className="aevos-eyebrow mb-4 inline-block">Próximo passo</div>
-          <h2 className="font-display font-bold text-3xl md:text-5xl leading-[1.1] max-w-3xl mx-auto">
+          <div className="font-display text-xs font-medium tracking-[0.18em] uppercase text-white mb-4 inline-block">Próximo passo</div>
+          <h2 className="font-display font-bold text-3xl md:text-5xl leading-[1.1] max-w-3xl mx-auto !text-white">
             Pronto para construir uma rotina que sustenta sua <span className="text-[#00C4FF]">performance</span>?
           </h2>
           <div className="mt-8 flex flex-wrap gap-3 justify-center">
@@ -342,7 +342,7 @@ const Home = () => {
               <span className="btn-cyan">Agendar Consulta Inicial <ArrowRight size={16} /></span>
             </Link>
             <Link to="/mapeamento">
-              <span className="btn-ghost" style={{borderColor:"#FFFFFF", color:"#FFFFFF"}}>Fazer Mapeamento IA</span>
+              <span className="btn-ghost-on-dark">Fazer Mapeamento IA</span>
             </Link>
           </div>
         </div>
