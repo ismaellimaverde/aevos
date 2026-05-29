@@ -31,19 +31,28 @@ const Header = () => {
           />
         </Link>
 
-        <nav className="hidden lg:flex items-center gap-7" data-testid="desktop-nav">
+        <nav className="hidden lg:flex items-center gap-2" data-testid="desktop-nav">
           {NAV.map((item) => (
             <NavLink
               key={item.to}
               to={item.to}
               className={({ isActive }) =>
-                `font-display text-[0.85rem] font-medium tracking-wide transition-colors ${
-                  isActive ? "text-black" : "text-[#333333] hover:text-black"
+                `relative font-display text-[0.85rem] font-medium tracking-wide px-3 py-1.5 transition-colors group ${
+                  isActive
+                    ? "bg-[#00C4FF] text-black"
+                    : "text-[#333333] hover:text-black"
                 }`
               }
               data-testid={`nav-link-${item.label.toLowerCase()}`}
             >
-              {item.label}
+              {({ isActive }) => (
+                <>
+                  {item.label}
+                  {!isActive && (
+                    <span className="absolute left-3 right-3 -bottom-0.5 h-[2px] bg-[#00C4FF] origin-left scale-x-0 transition-transform duration-200 group-hover:scale-x-100" />
+                  )}
+                </>
+              )}
             </NavLink>
           ))}
         </nav>

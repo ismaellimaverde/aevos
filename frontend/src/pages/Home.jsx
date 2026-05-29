@@ -105,7 +105,7 @@ const Home = () => {
               <img
                 src="/assets/hero-lifestyle.png"
                 alt="Performance, saúde metabólica e longevidade — Clínica AEVOS"
-                className="w-full h-full object-contain"
+                className="w-full h-full object-contain hero-float"
                 loading="eager"
               />
             </div>
