@@ -69,7 +69,7 @@ const Footer = () => {
           <p className="text-sm text-white/80">
             Dr. Guilherme Affonso Lima<br/>
             CRM SP 200364 · RQE 120948<br/>
-            Especialidade: Medicina Preventiva e Social
+            Especialidade: Medicina Preventiva, Performance e Longevidade
           </p>
         </div>
       </div>
