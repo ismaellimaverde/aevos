@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import Logo from "@/components/aevos/Logo";
-import { Instagram, Mail, MapPin } from "lucide-react";
+import { ChevronRight, Instagram, Mail, MapPin } from "lucide-react";
 
 const Footer = () => {
   return (
@@ -25,12 +25,12 @@ const Footer = () => {
             Navegação
           </h4>
           <ul className="space-y-2 text-sm text-white/80">
-            <li><Link to="/sobre" className="hover:text-[#00C4FF]" data-testid="footer-link-sobre">Sobre o Dr. Guilherme</Link></li>
-            <li><Link to="/metodo" className="hover:text-[#00C4FF]" data-testid="footer-link-metodo">Método AEVOS</Link></li>
-            <li><Link to="/planos" className="hover:text-[#00C4FF]" data-testid="footer-link-planos">Planos &amp; Investimento</Link></li>
-            <li><Link to="/tecnologia" className="hover:text-[#00C4FF]" data-testid="footer-link-tecnologia">Tecnologia &amp; Exames</Link></li>
-            <li><Link to="/mapeamento" className="hover:text-[#00C4FF]" data-testid="footer-link-mapeamento">Mapeamento Metabólico IA</Link></li>
-            <li><Link to="/parcerias" className="hover:text-[#00C4FF]" data-testid="footer-link-parcerias">Parcerias B2B</Link></li>
+            <li><Link to="/sobre" className="inline-flex items-center gap-2 hover:text-[#00C4FF] group" data-testid="footer-link-sobre"><ChevronRight size={14} className="text-[#00C4FF] transition-transform group-hover:translate-x-0.5" />Sobre o Dr. Guilherme</Link></li>
+            <li><Link to="/metodo" className="inline-flex items-center gap-2 hover:text-[#00C4FF] group" data-testid="footer-link-metodo"><ChevronRight size={14} className="text-[#00C4FF] transition-transform group-hover:translate-x-0.5" />Método AEVOS</Link></li>
+            <li><Link to="/planos" className="inline-flex items-center gap-2 hover:text-[#00C4FF] group" data-testid="footer-link-planos"><ChevronRight size={14} className="text-[#00C4FF] transition-transform group-hover:translate-x-0.5" />Planos &amp; Investimento</Link></li>
+            <li><Link to="/tecnologia" className="inline-flex items-center gap-2 hover:text-[#00C4FF] group" data-testid="footer-link-tecnologia"><ChevronRight size={14} className="text-[#00C4FF] transition-transform group-hover:translate-x-0.5" />Tecnologia &amp; Exames</Link></li>
+            <li><Link to="/mapeamento" className="inline-flex items-center gap-2 hover:text-[#00C4FF] group" data-testid="footer-link-mapeamento"><ChevronRight size={14} className="text-[#00C4FF] transition-transform group-hover:translate-x-0.5" />Mapeamento Metabólico IA</Link></li>
+            <li><Link to="/parcerias" className="inline-flex items-center gap-2 hover:text-[#00C4FF] group" data-testid="footer-link-parcerias"><ChevronRight size={14} className="text-[#00C4FF] transition-transform group-hover:translate-x-0.5" />Parcerias B2B</Link></li>
           </ul>
         </div>
 
