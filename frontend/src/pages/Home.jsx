@@ -203,7 +203,7 @@ const Home = () => {
               Você se identifica com algum desses perfis?
             </h2>
             <p className="mt-5 text-[#333333] text-base">
-              Selecione um perfil abaixo para iniciar seu Mapeamento Metabólico <span className="bg-black text-white px-2 py-0.5">gratuito</span> e receba uma leitura personalizada do seu perfil metabólico pelos profissionais da Clínica AEVOS.
+              Selecione um perfil abaixo para iniciar seu Mapeamento Metabólico <span className="bg-black text-white px-2 py-0.5">gratuito</span> e receba uma leitura personalizada do seu perfil agora mesmo.
             </p>
           </div>
 
