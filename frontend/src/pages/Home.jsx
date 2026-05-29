@@ -342,7 +342,7 @@ const Home = () => {
               <span className="btn-cyan">Agendar Consulta Inicial <ArrowRight size={16} /></span>
             </Link>
             <Link to="/mapeamento">
-              <span className="btn-ghost-on-dark">Fazer Mapeamento IA</span>
+              <span className="btn-ghost-on-dark">Fazer Mapeamento Online</span>
             </Link>
           </div>
         </div>

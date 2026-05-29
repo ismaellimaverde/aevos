@@ -96,7 +96,7 @@ const Tecnologia = () => {
           </h2>
           <div className="mt-8 flex flex-wrap gap-3 justify-center">
             <Link to="/contato"><span className="btn-cyan">Agendar Consulta Inicial</span></Link>
-            <Link to="/mapeamento"><span className="btn-ghost" style={{borderColor:"#FFFFFF", color:"#FFFFFF"}}>Fazer Mapeamento IA</span></Link>
+            <Link to="/mapeamento"><span className="btn-ghost" style={{borderColor:"#FFFFFF", color:"#FFFFFF"}}>Fazer Mapeamento Online</span></Link>
           </div>
         </div>
       </section>
