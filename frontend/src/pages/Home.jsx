@@ -319,7 +319,7 @@ const Home = () => {
           <div>
             <div className="aevos-eyebrow mb-3">Parcerias AEVOS</div>
             <h2 className="font-display font-bold text-3xl md:text-4xl text-black leading-[1.1]">
-              Sua empresa ou estúdio oferece saúde de verdade?
+              Sua marca ou empresa oferece saúde de verdade?
             </h2>
             <p className="mt-5 text-[#333333]">
               Conecte sua audiência a um padrão clínico AEVOS. Programas para estúdios, academias,
