@@ -11,23 +11,23 @@ const TESTIMONIALS = [
   {
     initials: "IN",
     name: "Ismael Nogueira",
-    role: "Engenheiro · Suzano",
+    role: "Publicitário · São Paulo",
     text: "Finalmente encontrei um médico que me ouviu de verdade. A abordagem preventiva e personalizada da AEVOS é diferente de tudo que já vi. Hoje consigo treinar melhor, dormir melhor e o rendimento no trabalho melhorou muito.",
   },
   {
     initials: "CM",
     name: "Chris Moura",
-    role: "Enfermeira · Poá",
+    role: "Enfermeira · Mogi das Cruzes",
     text: "Sempre quis cuidar da saúde de forma mais inteligente, mas não sabia como. A AEVOS me deu um mapa claro do meu corpo e um plano real para chegar onde quero. O acompanhamento é próximo e a equipe é incrível.",
   },
 ];
 
 const Testimonials = () => {
   return (
-    <section className="pt-16 md:pt-24 pb-16 md:pb-24" data-testid="home-testimonials">
+    <section className="pt-4 md:pt-6 pb-16 md:pb-24" data-testid="home-testimonials">
       <div className="aevos-container">
         <div className="text-center max-w-2xl mx-auto">
-          <span className="inline-block aevos-eyebrow bg-[#E6F8FF] border border-[#00C4FF]/30 px-3 py-1">
+          <span className="aevos-eyebrow">
             Quem já transformou
           </span>
           <h2 className="font-display font-bold text-4xl md:text-5xl text-black mt-5 leading-[1.05]">
