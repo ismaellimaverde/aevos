@@ -166,7 +166,7 @@ const Planos = () => {
 
       <section className="section-pad bg-black text-white text-center">
         <div className="aevos-container">
-          <h2 className="font-display font-bold text-3xl md:text-5xl max-w-3xl mx-auto leading-[1.1]">
+          <h2 className="font-display font-bold text-3xl md:text-5xl max-w-3xl mx-auto leading-[1.1] !text-white">
             Dúvidas? Vamos conversar antes de você decidir.
           </h2>
           <div className="mt-8 flex flex-wrap gap-3 justify-center">
