@@ -59,7 +59,7 @@ const Header = () => {
 
         <div className="hidden lg:flex items-center gap-3">
           <Link to="/mapeamento" data-testid="header-quiz-cta">
-            <span className="btn-cyan text-[0.78rem]">Mapeamento IA</span>
+            <span className="btn-cyan text-[0.78rem]">Mapeamento Online</span>
           </Link>
           <Link to="/contato" data-testid="header-schedule-cta">
             <span className="btn-primary text-[0.78rem]">Agendar Consulta</span>
@@ -105,7 +105,7 @@ const Header = () => {
             ))}
             <div className="flex flex-col gap-2 pt-3">
               <Link to="/mapeamento" onClick={() => setOpen(false)}>
-                <span className="btn-cyan w-full justify-center text-[0.85rem]">Mapeamento IA</span>
+                <span className="btn-cyan w-full justify-center text-[0.85rem]">Mapeamento Online</span>
               </Link>
               <Link to="/contato" onClick={() => setOpen(false)}>
                 <span className="btn-primary w-full justify-center text-[0.85rem]">Agendar Consulta</span>
