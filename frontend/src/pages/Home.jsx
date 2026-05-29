@@ -195,7 +195,7 @@ const Home = () => {
       </section>
 
       {/* ============ PERFIS ============ */}
-      <section className="section-pad" data-testid="home-profiles">
+      <section className="pt-20 md:pt-28 pb-8 md:pb-10" data-testid="home-profiles">
         <div className="aevos-container">
           <div className="max-w-3xl">
             <div className="aevos-eyebrow mb-3">Perfis de paciente</div>
@@ -218,7 +218,7 @@ const Home = () => {
       </section>
 
       {/* ============ PLANOS ============ */}
-      <section className="section-pad" data-testid="home-plans">
+      <section className="pt-8 md:pt-12 pb-20 md:pb-28" data-testid="home-plans">
         <div className="aevos-container">
           <div className="max-w-3xl">
             <div className="aevos-eyebrow mb-3">Planos & Investimento</div>
