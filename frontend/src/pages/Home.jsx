@@ -310,7 +310,7 @@ const Home = () => {
       </section>
 
       {/* ============ B2B ============ */}
-      <section className="section-pad" data-testid="home-b2b">
+      <section className="py-10 md:py-14" data-testid="home-b2b">
         <div className="aevos-container border border-black p-10 md:p-16 grid lg:grid-cols-2 gap-8 items-center">
           <div>
             <div className="aevos-eyebrow mb-3">Parcerias AEVOS</div>
