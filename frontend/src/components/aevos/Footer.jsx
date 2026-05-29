@@ -9,7 +9,7 @@ const Footer = () => {
       <div className="aevos-container pt-8 pb-12 md:pt-10 md:pb-14 grid gap-10 md:grid-cols-4">
         <div className="md:col-span-1">
           <img
-            src="/assets/aevos-horizontal-light.svg"
+            src="/assets/aevos-horizontal-light-v2.svg"
             alt="AEVOS — Ciência que multiplica vida"
             className="h-9 w-auto"
             draggable={false}
